@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pengumuman Pemenang Giveaway Resmi</title>
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LEC2EK4M"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-F3LEC2EK4M');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #000000;
+            --accent-color: #FFD700; /* Gold accent */
+            --bg-color: #ffffff;
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --card-bg: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 480px; /* Standar Lebar HP */
+            margin: 0 auto;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Style */
+        header {
+            text-align: center;
+            padding: 40px 0 20px;
+        }
+
+        .badge {
+            background: var(--primary-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        /* Announcement Card */
+        .announcement-box {
+            background: var(--card-bg);
+            border: 1px solid #eeeeee;
+            border-radius: 24px;
+            padding: 25px;
+            margin-top: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            text-align: center;
+        }
+
+        .congrats-text {
+            color: #d4af37; /* Gold */
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .winner-list {
+            margin: 20px 0;
+            list-style: none;
+        }
+
+        .winner-item {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid var(--primary-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+
+        .prize {
+            font-size: 14px;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* Footer Image */
+        .footer-image-container {
+            margin-top: auto;
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+
+        .footer-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .footer-image:hover {
+            transform: scale(1.02);
+        }
+
+        .disclaimer {
+            font-size: 11px;
+            color: #999;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate {
+            animation: fadeIn 0.8s ease forwards;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="animate">
+            <span class="badge">Official Announcement</span>
+            <h1>Pemenang <br>Giveaway Resmi</h1>
+            <p style="color: var(--text-muted);">Selamat kepada seluruh pemenang yang beruntung!</p>
+        </header>
+
+        <main class="announcement-box animate" style="animation-delay: 0.2s;">
+            <p class="congrats-text">🎊 CONGRATULATIONS 🎊</p>
+            <p style="font-size: 14px; margin-bottom: 20px;">Keputusan tim juri bersifat mutlak dan tidak dapat diganggu gugat.</p>
+            
+            <div class="winner-list">
+                <div class="winner-item">
+                    <span>@username_1***</span>
+                    <span class="prize">Hadiah Utama</span>
+                </div>
+                <div class="winner-item">
+                    <span>@pemenang_ke***</span>
+                    <span class="prize">Juara 2</span>
+                </div>
+                <div class="winner-item">
+                    <span>@lucky_user***</span>
+                    <span class="prize">Juara 3</span>
+                </div>
+            </div>
+
+            <p style="font-size: 13px; color: var(--text-muted);">Silahkan hubungi admin melalui DM untuk proses verifikasi data lebih lanjut.</p>
+        </main>
+
+        <div class="footer-image-container animate" style="animation-delay: 0.4s;">
+            <img src="https://www.image2url.com/r2/default/images/1777280756114-548c3020-af34-4ec5-b58d-ec6e8271ec4d.png" 
+                 alt="Giveaway Image" 
+                 class="footer-image">
+            
+            <p class="disclaimer">© 2026 Giveaway Management System. All Rights Reserved.</p>
+        </div>
+    </div>
+
+</body>
+</html>
